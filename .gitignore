@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Dataset
+dataset/
+
+# Generated Audio
+generated_music/
+*.wav
+*.mp3
+*.mid
+
+# Trained Model Files
+*.keras
+*.h5
+*.weights.h5
+
+# Backup Files
+app_backup.py
+*.bak
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
